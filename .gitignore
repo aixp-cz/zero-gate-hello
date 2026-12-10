@@ -6,3 +6,4 @@ setup.ps1
 tools/
 .playwright-mcp/
 FPGA*.md
+__pycache__/
