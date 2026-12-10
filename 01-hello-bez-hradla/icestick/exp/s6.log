@@ -1,0 +1,164 @@
+Info: constrained 'clk' to bel 'X0/Y8/io1'
+Info: constrained 'tx' to bel 'X0/Y12/io0'
+Info: constrained 'one_pin' to bel 'X13/Y3/io1'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: tx feeds SB_IO io_tx, removing $nextpnr_obuf tx.
+Info: one_pin feeds SB_IO io_one, removing $nextpnr_ibuf one_pin.
+Info: Packing LUT-FFs..
+Info:        0 LCs used as LUT4 only
+Info:        0 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:        0 LCs used as DFF only
+Info: Packing carries..
+Info:        0 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:        0 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting clk$SB_IO_IN (fanout 11)
+Info: Constraining chains...
+Info:        0 LCs used to legalise carry chains.
+Info: Checksum: 0x460e6018
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:       0/   1280     0%
+Info: 	        ICESTORM_RAM:       5/     16    31%
+Info: 	               SB_IO:       3/     96     3%
+Info: 	               SB_GB:       1/      8    12%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+
+Info: Placed 3 cells based on constraints.
+Info: Creating initial analytic placement for 6 cells, random placement wirelen = 98.
+Info:     at initial placer iter 0, wirelen = 23
+Info:     at initial placer iter 1, wirelen = 23
+Info:     at initial placer iter 2, wirelen = 23
+Info:     at initial placer iter 3, wirelen = 23
+Info: Running main analytical placer, max placement attempts per cell = 10000.
+Info:     at iteration #1, type SB_GB: wirelen solved = 23, spread = 23, legal = 23; time = 0.00s
+Info:     at iteration #1, type ICESTORM_RAM: wirelen solved = 23, spread = 49, legal = 50; time = 0.00s
+Info:     at iteration #1, type ALL: wirelen solved = 23, spread = 49, legal = 53; time = 0.00s
+Info:     at iteration #2, type SB_GB: wirelen solved = 53, spread = 53, legal = 53; time = 0.00s
+Info:     at iteration #2, type ICESTORM_RAM: wirelen solved = 23, spread = 49, legal = 50; time = 0.00s
+Info:     at iteration #2, type ALL: wirelen solved = 23, spread = 49, legal = 50; time = 0.00s
+Info:     at iteration #3, type SB_GB: wirelen solved = 50, spread = 50, legal = 50; time = 0.00s
+Info:     at iteration #3, type ICESTORM_RAM: wirelen solved = 23, spread = 51, legal = 59; time = 0.00s
+Info:     at iteration #3, type ALL: wirelen solved = 23, spread = 51, legal = 61; time = 0.00s
+Info:     at iteration #4, type SB_GB: wirelen solved = 61, spread = 61, legal = 61; time = 0.00s
+Info:     at iteration #4, type ICESTORM_RAM: wirelen solved = 23, spread = 49, legal = 46; time = 0.00s
+Info:     at iteration #4, type ALL: wirelen solved = 23, spread = 49, legal = 62; time = 0.00s
+Info:     at iteration #5, type SB_GB: wirelen solved = 62, spread = 62, legal = 62; time = 0.00s
+Info:     at iteration #5, type ICESTORM_RAM: wirelen solved = 23, spread = 51, legal = 58; time = 0.00s
+Info:     at iteration #5, type ALL: wirelen solved = 23, spread = 51, legal = 56; time = 0.00s
+Info:     at iteration #6, type SB_GB: wirelen solved = 56, spread = 56, legal = 56; time = 0.00s
+Info:     at iteration #6, type ICESTORM_RAM: wirelen solved = 23, spread = 51, legal = 60; time = 0.00s
+Info:     at iteration #6, type ALL: wirelen solved = 23, spread = 51, legal = 60; time = 0.00s
+Info:     at iteration #7, type SB_GB: wirelen solved = 60, spread = 60, legal = 60; time = 0.00s
+Info:     at iteration #7, type ICESTORM_RAM: wirelen solved = 23, spread = 49, legal = 56; time = 0.00s
+Info:     at iteration #7, type ALL: wirelen solved = 23, spread = 49, legal = 58; time = 0.00s
+Info: HeAP Placer Time: 0.02s
+Info:   of which solving equations: 0.01s
+Info:   of which spreading cells: 0.00s
+Info:   of which strict legalisation: 0.00s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 17, wirelen = 50
+Info:   at iteration #5: temp = 0.000000, timing cost = 22, wirelen = 44
+Info:   at iteration #5: temp = 0.000000, timing cost = 22, wirelen = 44 
+Info: SA placement time 0.01s
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 254.39 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async> -> posedge clk$SB_IO_IN_$glb_clk: 2.58 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 4 endpoint(s)
+Info:          + represents [1,4) endpoint(s)
+Info: [ 79402,  79457) |+
+Info: [ 79457,  79512) | 
+Info: [ 79512,  79567) |+
+Info: [ 79567,  79622) | 
+Info: [ 79622,  79677) |+
+Info: [ 79677,  79732) |+
+Info: [ 79732,  79787) | 
+Info: [ 79787,  79842) |+
+Info: [ 79842,  79897) | 
+Info: [ 79897,  79952) |+
+Info: [ 79952,  80007) | 
+Info: [ 80007,  80062) | 
+Info: [ 80062,  80117) |+
+Info: [ 80117,  80172) | 
+Info: [ 80172,  80227) | 
+Info: [ 80227,  80282) | 
+Info: [ 80282,  80337) | 
+Info: [ 80337,  80392) | 
+Info: [ 80392,  80447) | 
+Info: [ 80447,  80502) |************************************************************ 
+Info: Checksum: 0x2ab1d375
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 305 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:        322 |       17        305 |   17   305 |         0|       0.13       0.13|
+Info: Routing complete.
+Info: Router1 time 0.13s
+Info: Checksum: 0x6b0d574f
+
+Info: Critical path report for clock 'clk$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  2.15  2.15 Source ram_d_RAM.RDATA_8
+Info:    routing  1.99  4.14 Net d[8] (3,3) -> (3,11)
+Info:                          Sink ram_m_RAM.RCLKE
+Info:                          Defined in:
+Info:                               hello.v:29.10-29.14
+Info:      setup  0.10  4.24 Source ram_m_RAM.RCLKE
+Info: 2.25 ns logic, 1.99 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge clk$SB_IO_IN_$glb_clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source io_one.D_IN_0
+Info:    routing  3.37  3.37 Net $PACKER_VCC_NET (13,3) -> (0,12)
+Info:                          Sink io_tx.CLOCK_ENABLE
+Info:                          Defined in:
+Info:                               hello.v:21.10-21.26
+Info:      setup  0.08  3.45 Source io_tx.CLOCK_ENABLE
+Info: 0.08 ns logic, 3.37 ns routing
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 236.13 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async> -> posedge clk$SB_IO_IN_$glb_clk: 3.45 ns
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 79098,  79153) |+
+Info: [ 79153,  79208) | 
+Info: [ 79208,  79263) | 
+Info: [ 79263,  79318) | 
+Info: [ 79318,  79373) | 
+Info: [ 79373,  79428) |+
+Info: [ 79428,  79483) |+
+Info: [ 79483,  79538) | 
+Info: [ 79538,  79593) | 
+Info: [ 79593,  79648) |**+
+Info: [ 79648,  79703) | 
+Info: [ 79703,  79758) |+
+Info: [ 79758,  79813) |*+
+Info: [ 79813,  79868) | 
+Info: [ 79868,  79923) | 
+Info: [ 79923,  79978) |+
+Info: [ 79978,  80033) |+
+Info: [ 80033,  80088) | 
+Info: [ 80088,  80143) |************************************************************ 
+Info: [ 80143,  80198) |***********************************+
+
+Info: Program finished normally.

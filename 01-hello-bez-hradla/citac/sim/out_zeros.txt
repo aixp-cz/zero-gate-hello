@@ -1,0 +1,29 @@
+perioda radku: 0.6933333333333334 ms, simulace 21 ms
+=== z50
+INFO nuly po startu [takty] D=50 P1=50 P2=50 E=50 M=50 X=50 F=50 C0..3=50,50,50,50 S0..3=50,50,50,50
+radek: 28, prvni 0002, posledni 0029, preskoceno zkomolenych: [], chybnych stopbitu: 0
+PASS
+=== z400
+INFO nuly po startu [takty] D=400 P1=400 P2=400 E=400 M=400 X=400 F=400 C0..3=400,400,400,400 S0..3=400,400,400,400
+radek: 28, prvni 0002, posledni 0029, preskoceno zkomolenych: [], chybnych stopbitu: 0
+PASS
+=== zrand1
+INFO nuly po startu [takty] D=75 P1=21 P2=345 E=130 M=322 X=341 F=218 C0..3=182,22,231,347 S0..3=63,33,127,65
+radek: 28, prvni 0002, posledni 0029, preskoceno zkomolenych: [], chybnych stopbitu: 0
+PASS
+=== zrand2
+INFO nuly po startu [takty] D=223 P1=79 P2=11 E=60 M=113 X=249 F=240 C0..3=293,117,149,317 S0..3=327,2,222,3
+radek: 28, prvni 0002, posledni 0029, preskoceno zkomolenych: [], chybnych stopbitu: 0
+PASS
+celkem: PASS
+
+=== kontrola ucinnosti (tb.v +probe, ms=5)
+takt (posedge clk)  25 / 40 / 55 / 205 / 425, hodnoty RDATA_I  D, M, C0:
+bez nul    : 25: D=0018 M=023d C0=0000 | 40: D=0027 M=023d | 55: D=0036 M=023d | 205: D=0064 | 425: D=0008
++zeros=50  : 25: D=0000 M=0000 C0=0000 | 40: D=0000 M=0000 | 55 (po release): D=0004 M=023d | 205: D=0032 | 425: D=003e
++zeros=400 : 25,40,55,205: D=0000 M=0000 C0=0000 | 425 (po release): D=0018 M=023d
+(C0 je v tomto behu 0000 vsude, takze na nem se ucinek nepoznal; D a M ano.)
+Prvni sestupna hrana TX: bez nul 685047000 ps, z50 689214000 ps (+4167 ns = 50 taktu), z400 718381000 ps (+33334 ns = 400 taktu).
+=> force pusobi, cesta dut.<ram40_x_y>.RDATA_I je spravna, start se posune presne o delku nuloveho obdobi.
+Prvni radka 0002: proud zacina "0001\r\n0002\r\n..."; check_lines.py zahazuje vse pred prvnim CRLF (parts[1:]), tedy "0001" - ne zkomolenina, jen zahozeny zacatek.
+run_sims.sh po uprave tb.v: rc=0, base/s9990/s0095/rand1-3/upset vsechny PASS, celkem PASS (vystup: out_sims_rerun.txt).

@@ -1,0 +1,5 @@
+# iCESugar v1.5 (overeno: wuxx/icesugar src/common/io.pcf + schematic/iCESugar-v1.5.pdf)
+set_io clk     35   # IOT_46B_G0, ICE_CLK = MCO iCELinku pres jumper J1
+set_io tx      6    # IOB_13B -> J5 -> UART3_RX iCELinku
+set_io one_pin 13   # IOB_24A = FLASH_IO3 (HOLD#), 10k pull-up na desce; zdroj log. 1
+# RX = 4, RGB LED 39/40/41 (aktivni v nule, open-drain): nezapojeny -> zhasnute

@@ -1,0 +1,6 @@
+# Lattice iCEstick (iCE40HX1K-TQ144)
+# clk/TX/RX overeno: YosysHQ/icestorm examples/icestick/icestick.pcf (clk 21, TX 8, RX 9)
+set_io clk     21   # 12 MHz oscilator
+set_io tx      8    # FPGA TX -> FTDI (FT2232H kanal B) RXD
+set_io one_pin 78   # PMOD J2 pozice 1 (PIO1_02 dle EB82); cislo 78 neovereno primarnim zdrojem; jen vnitrni pull-up
+# RX = 9 nepouzit

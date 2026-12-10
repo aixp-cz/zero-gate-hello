@@ -1,0 +1,11 @@
+Reading input file.
+Analyzing connectivity.
+Counting resources.
+
+DFFs:      0
+LUTs:      0
+CARRYs:    0
+BRAMs:     6
+IOBs:      3
+PLLs:      0
+GLBs:      1

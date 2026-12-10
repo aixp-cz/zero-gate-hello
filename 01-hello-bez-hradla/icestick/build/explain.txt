@@ -1,0 +1,1081 @@
+Reading file 'build/hello.asc'..
+Fabric size (without IO tiles): 12 x 16
+
+.io_tile 13 3
+IOB_1 PINTYPE_0
+buffer io_1/D_IN_0 span12_horz_20
+buffer io_1/D_IN_0 span4_horz_12
+buffer io_1/D_IN_0 span4_vert_b_10
+buffer local_g0_2 io_global/cen
+buffer span4_vert_b_10 local_g0_2
+
+.io_tile 0 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+IoCtrl IE_0
+IoCtrl IE_1
+
+.io_tile 13 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+IoCtrl IE_0
+IoCtrl IE_1
+
+.io_tile 0 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+IoCtrl IE_0
+IoCtrl IE_1
+
+.io_tile 13 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+routing span4_vert_b_2 span4_horz_13
+
+.io_tile 0 8
+IOB_1 PINTYPE_0
+IoCtrl IE_1
+IoCtrl REN_0
+buffer io_1/D_IN_0 span4_vert_b_6
+buffer local_g1_6 fabout
+buffer span4_vert_b_6 local_g1_6
+
+.io_tile 0 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+IOB_0 PINTYPE_0
+IOB_0 PINTYPE_2
+IOB_0 PINTYPE_3
+IOB_0 PINTYPE_4
+IoCtrl IE_0
+IoCtrl IE_1
+IoCtrl REN_1
+buffer glb_netwk_6 io_global/outclk
+buffer local_g1_5 io_global/cen
+buffer local_g1_7 io_0/D_OUT_0
+buffer span4_horz_15 local_g1_7
+buffer span4_vert_b_5 local_g1_5
+
+.io_tile 13 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.io_tile 0 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+IoCtrl IE_0
+IoCtrl IE_1
+routing span4_horz_31 span4_vert_b_1
+
+.io_tile 13 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+IoCtrl IE_0
+IoCtrl IE_1
+
+.logic_tile 2 3
+routing sp12_h_r_0 sp12_v_t_23
+
+.logic_tile 7 3
+routing sp4_h_r_4 sp4_h_l_42
+
+.logic_tile 11 3
+routing sp4_h_r_1 sp4_h_l_41
+
+.logic_tile 1 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 2 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 4 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 5 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 6 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 7 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 8 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 9 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 11 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 12 4
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 1 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 2 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 4 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 5 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 6 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 7 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+routing sp4_h_r_3 sp4_h_l_38
+
+.logic_tile 8 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 9 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 11 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+routing sp4_h_r_0 sp4_h_l_38
+
+.logic_tile 12 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 1 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 2 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+LC_2 0000000010000000 0000
+LC_4 0010000000000000 0000
+buffer local_g2_7 lutff_2/in_3
+buffer local_g2_7 lutff_4/in_1
+buffer sp12_v_b_7 local_g2_7
+buffer sp12_v_b_7 sp4_v_b_15
+
+.logic_tile 4 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 5 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 6 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 7 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 8 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 9 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 11 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 12 12
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 1 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 2 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+routing sp4_v_b_2 sp4_h_l_42
+
+.logic_tile 4 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 5 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 6 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 7 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 8 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 9 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 11 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.logic_tile 12 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+
+.ramb_tile 3 3
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+RamConfig PowerUp
+routing sp4_h_r_7 sp4_v_t_36
+routing sp4_h_r_7 sp4_v_t_42
+
+.ramb_tile 10 3
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+RamConfig PowerUp
+
+.ramb_tile 3 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+buffer glb_netwk_6 ram/WCLK
+buffer local_g0_4 ram/WE
+buffer local_g2_3 ram/MASK_0
+buffer local_g2_3 ram/MASK_2
+buffer local_g2_3 ram/MASK_4
+buffer local_g2_3 ram/MASK_6
+buffer local_g2_3 ram/WADDR_1
+buffer local_g2_3 ram/WADDR_3
+buffer local_g2_3 ram/WADDR_5
+buffer local_g2_3 ram/WADDR_7
+buffer local_g2_3 ram/WADDR_9
+buffer local_g2_3 ram/WDATA_0
+buffer local_g2_3 ram/WDATA_2
+buffer local_g2_3 ram/WDATA_4
+buffer local_g2_3 ram/WDATA_6
+buffer local_g3_3 ram/MASK_1
+buffer local_g3_3 ram/MASK_3
+buffer local_g3_3 ram/MASK_5
+buffer local_g3_3 ram/MASK_7
+buffer local_g3_3 ram/WADDR_0
+buffer local_g3_3 ram/WADDR_10
+buffer local_g3_3 ram/WADDR_2
+buffer local_g3_3 ram/WADDR_4
+buffer local_g3_3 ram/WADDR_6
+buffer local_g3_3 ram/WADDR_8
+buffer local_g3_3 ram/WCLKE
+buffer local_g3_3 ram/WDATA_1
+buffer local_g3_3 ram/WDATA_3
+buffer local_g3_3 ram/WDATA_5
+buffer local_g3_3 ram/WDATA_7
+buffer ram/RDATA_0 sp4_v_b_16
+buffer ram/RDATA_1 sp4_r_v_b_35
+buffer ram/RDATA_2 sp4_r_v_b_21
+buffer ram/RDATA_3 sp4_v_b_22
+buffer ram/RDATA_4 sp4_r_v_b_25
+buffer ram/RDATA_5 sp4_v_b_26
+buffer ram/RDATA_6 sp4_v_b_12
+buffer ram/RDATA_7 sp4_r_v_b_31
+buffer sp4_h_r_4 local_g0_4
+buffer sp4_v_b_27 local_g2_3
+buffer sp4_v_b_27 local_g3_3
+routing sp4_h_r_3 sp4_v_t_44
+routing sp4_v_t_46 sp4_h_r_4
+
+.ramb_tile 10 5
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+RamConfig PowerUp
+
+.ramb_tile 3 7
+buffer glb_netwk_6 ram/WCLK
+buffer local_g0_4 ram/WE
+buffer local_g2_3 ram/MASK_0
+buffer local_g2_3 ram/MASK_2
+buffer local_g2_3 ram/MASK_4
+buffer local_g2_3 ram/MASK_6
+buffer local_g2_3 ram/WADDR_1
+buffer local_g2_3 ram/WADDR_3
+buffer local_g2_3 ram/WADDR_5
+buffer local_g2_3 ram/WADDR_7
+buffer local_g2_3 ram/WADDR_9
+buffer local_g2_3 ram/WDATA_0
+buffer local_g2_3 ram/WDATA_2
+buffer local_g2_3 ram/WDATA_4
+buffer local_g2_3 ram/WDATA_6
+buffer local_g3_3 ram/MASK_1
+buffer local_g3_3 ram/MASK_3
+buffer local_g3_3 ram/MASK_5
+buffer local_g3_3 ram/MASK_7
+buffer local_g3_3 ram/WADDR_0
+buffer local_g3_3 ram/WADDR_10
+buffer local_g3_3 ram/WADDR_2
+buffer local_g3_3 ram/WADDR_4
+buffer local_g3_3 ram/WADDR_6
+buffer local_g3_3 ram/WADDR_8
+buffer local_g3_3 ram/WCLKE
+buffer local_g3_3 ram/WDATA_1
+buffer local_g3_3 ram/WDATA_3
+buffer local_g3_3 ram/WDATA_5
+buffer local_g3_3 ram/WDATA_7
+buffer ram/RDATA_0 sp4_v_b_16
+buffer ram/RDATA_1 sp4_r_v_b_35
+buffer ram/RDATA_2 sp4_r_v_b_21
+buffer ram/RDATA_3 sp4_v_b_22
+buffer ram/RDATA_4 sp4_r_v_b_25
+buffer ram/RDATA_5 sp4_v_b_26
+buffer ram/RDATA_6 sp4_v_b_12
+buffer ram/RDATA_7 sp4_r_v_b_15
+buffer sp4_h_r_4 local_g0_4
+buffer sp4_v_b_27 local_g2_3
+buffer sp4_v_b_27 local_g3_3
+routing sp4_v_t_46 sp4_h_r_4
+
+.ramb_tile 3 9
+buffer glb_netwk_6 ram/WCLK
+buffer local_g0_4 ram/WE
+buffer local_g2_3 ram/MASK_0
+buffer local_g2_3 ram/MASK_2
+buffer local_g2_3 ram/MASK_4
+buffer local_g2_3 ram/MASK_6
+buffer local_g2_3 ram/WADDR_1
+buffer local_g2_3 ram/WADDR_3
+buffer local_g2_3 ram/WADDR_5
+buffer local_g2_3 ram/WADDR_7
+buffer local_g2_3 ram/WADDR_9
+buffer local_g2_3 ram/WDATA_0
+buffer local_g2_3 ram/WDATA_2
+buffer local_g2_3 ram/WDATA_4
+buffer local_g2_3 ram/WDATA_6
+buffer local_g3_3 ram/MASK_1
+buffer local_g3_3 ram/MASK_3
+buffer local_g3_3 ram/MASK_5
+buffer local_g3_3 ram/MASK_7
+buffer local_g3_3 ram/WADDR_0
+buffer local_g3_3 ram/WADDR_10
+buffer local_g3_3 ram/WADDR_2
+buffer local_g3_3 ram/WADDR_4
+buffer local_g3_3 ram/WADDR_6
+buffer local_g3_3 ram/WADDR_8
+buffer local_g3_3 ram/WCLKE
+buffer local_g3_3 ram/WDATA_1
+buffer local_g3_3 ram/WDATA_3
+buffer local_g3_3 ram/WDATA_5
+buffer local_g3_3 ram/WDATA_7
+buffer ram/RDATA_0 sp4_v_b_32
+buffer ram/RDATA_1 sp4_r_v_b_35
+buffer ram/RDATA_2 sp4_r_v_b_21
+buffer ram/RDATA_3 sp4_v_b_22
+buffer ram/RDATA_4 sp4_v_b_40
+buffer ram/RDATA_5 sp4_v_b_26
+buffer ram/RDATA_6 sp4_v_b_28
+buffer ram/RDATA_7 sp4_r_v_b_31
+buffer sp4_h_r_4 local_g0_4
+buffer sp4_v_b_27 local_g2_3
+buffer sp4_v_b_27 local_g3_3
+routing sp4_v_b_5 sp4_v_t_45
+routing sp4_v_t_46 sp4_h_r_4
+
+.ramb_tile 3 11
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+buffer glb_netwk_6 ram/WCLK
+buffer local_g0_4 ram/WE
+buffer local_g2_3 ram/MASK_0
+buffer local_g2_3 ram/MASK_2
+buffer local_g2_3 ram/MASK_4
+buffer local_g2_3 ram/MASK_6
+buffer local_g2_3 ram/WADDR_1
+buffer local_g2_3 ram/WADDR_3
+buffer local_g2_3 ram/WADDR_5
+buffer local_g2_3 ram/WADDR_7
+buffer local_g2_3 ram/WADDR_9
+buffer local_g2_3 ram/WDATA_0
+buffer local_g2_3 ram/WDATA_2
+buffer local_g2_3 ram/WDATA_4
+buffer local_g2_3 ram/WDATA_6
+buffer local_g3_3 ram/MASK_1
+buffer local_g3_3 ram/MASK_3
+buffer local_g3_3 ram/MASK_5
+buffer local_g3_3 ram/MASK_7
+buffer local_g3_3 ram/WADDR_0
+buffer local_g3_3 ram/WADDR_10
+buffer local_g3_3 ram/WADDR_2
+buffer local_g3_3 ram/WADDR_4
+buffer local_g3_3 ram/WADDR_6
+buffer local_g3_3 ram/WADDR_8
+buffer local_g3_3 ram/WCLKE
+buffer local_g3_3 ram/WDATA_1
+buffer local_g3_3 ram/WDATA_3
+buffer local_g3_3 ram/WDATA_5
+buffer local_g3_3 ram/WDATA_7
+buffer ram/RDATA_0 sp4_h_r_0
+buffer sp4_h_r_4 local_g0_4
+buffer sp4_v_b_27 local_g2_3
+buffer sp4_v_b_27 local_g3_3
+routing sp4_h_r_0 sp4_v_t_37
+routing sp4_v_t_46 sp4_h_r_4
+
+.ramb_tile 10 11
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+RamConfig PowerUp
+
+.ramb_tile 3 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+buffer glb_netwk_6 ram/WCLK
+buffer local_g0_4 ram/WE
+buffer local_g2_3 ram/MASK_0
+buffer local_g2_3 ram/MASK_2
+buffer local_g2_3 ram/MASK_4
+buffer local_g2_3 ram/MASK_6
+buffer local_g2_3 ram/WADDR_1
+buffer local_g2_3 ram/WADDR_3
+buffer local_g2_3 ram/WADDR_5
+buffer local_g2_3 ram/WADDR_7
+buffer local_g2_3 ram/WADDR_9
+buffer local_g2_3 ram/WDATA_0
+buffer local_g2_3 ram/WDATA_2
+buffer local_g2_3 ram/WDATA_4
+buffer local_g2_3 ram/WDATA_6
+buffer local_g3_3 ram/MASK_1
+buffer local_g3_3 ram/MASK_3
+buffer local_g3_3 ram/MASK_5
+buffer local_g3_3 ram/MASK_7
+buffer local_g3_3 ram/WADDR_0
+buffer local_g3_3 ram/WADDR_10
+buffer local_g3_3 ram/WADDR_2
+buffer local_g3_3 ram/WADDR_4
+buffer local_g3_3 ram/WADDR_6
+buffer local_g3_3 ram/WADDR_8
+buffer local_g3_3 ram/WCLKE
+buffer local_g3_3 ram/WDATA_1
+buffer local_g3_3 ram/WDATA_3
+buffer local_g3_3 ram/WDATA_5
+buffer local_g3_3 ram/WDATA_7
+buffer ram/RDATA_0 sp12_v_b_16
+buffer ram/RDATA_1 sp4_r_v_b_35
+buffer ram/RDATA_2 sp4_r_v_b_21
+buffer ram/RDATA_3 sp4_v_b_22
+buffer ram/RDATA_4 sp4_r_v_b_25
+buffer ram/RDATA_5 sp4_v_b_26
+buffer ram/RDATA_6 sp4_v_b_28
+buffer ram/RDATA_7 sp4_r_v_b_31
+buffer sp4_h_r_4 local_g0_4
+buffer sp4_v_b_27 local_g2_3
+buffer sp4_v_b_27 local_g3_3
+routing sp4_v_t_46 sp4_h_r_4
+
+.ramb_tile 10 13
+ColBufCtrl glb_netwk_0
+ColBufCtrl glb_netwk_1
+ColBufCtrl glb_netwk_2
+ColBufCtrl glb_netwk_3
+ColBufCtrl glb_netwk_4
+ColBufCtrl glb_netwk_5
+ColBufCtrl glb_netwk_6
+ColBufCtrl glb_netwk_7
+RamConfig PowerUp
+
+.ramt_tile 3 6
+buffer glb_netwk_6 ram/RCLK
+buffer local_g0_2 ram/RCLKE
+buffer local_g0_3 ram/RADDR_3
+buffer local_g0_4 ram/RE
+buffer local_g0_6 ram/MASK_11
+buffer local_g0_6 ram/MASK_13
+buffer local_g0_6 ram/MASK_15
+buffer local_g0_6 ram/MASK_9
+buffer local_g0_6 ram/RADDR_10
+buffer local_g0_6 ram/RADDR_8
+buffer local_g0_6 ram/WDATA_11
+buffer local_g0_6 ram/WDATA_13
+buffer local_g0_6 ram/WDATA_15
+buffer local_g0_6 ram/WDATA_9
+buffer local_g0_7 ram/RADDR_5
+buffer local_g1_1 ram/RADDR_6
+buffer local_g1_5 ram/RADDR_0
+buffer local_g1_6 ram/MASK_10
+buffer local_g1_6 ram/MASK_12
+buffer local_g1_6 ram/MASK_14
+buffer local_g1_6 ram/MASK_8
+buffer local_g1_6 ram/RADDR_9
+buffer local_g1_6 ram/WDATA_10
+buffer local_g1_6 ram/WDATA_12
+buffer local_g1_6 ram/WDATA_14
+buffer local_g1_6 ram/WDATA_8
+buffer local_g2_0 ram/RADDR_2
+buffer local_g2_4 ram/RADDR_4
+buffer local_g3_2 ram/RADDR_7
+buffer local_g3_6 ram/RADDR_1
+buffer ram/RDATA_15 sp4_h_r_14
+buffer ram/RDATA_15 sp4_v_b_14
+buffer ram/RDATA_15 sp4_v_b_46
+buffer ram/RDATA_8 sp4_h_r_0
+buffer ram/RDATA_8 sp4_v_b_0
+buffer ram/RDATA_8 sp4_v_b_32
+buffer sp4_h_r_14 local_g0_6
+buffer sp4_h_r_14 local_g1_6
+buffer sp4_r_v_b_12 local_g2_4
+buffer sp4_r_v_b_18 local_g3_2
+buffer sp4_r_v_b_22 local_g3_6
+buffer sp4_r_v_b_8 local_g2_0
+buffer sp4_v_b_1 local_g1_1
+buffer sp4_v_b_11 local_g0_3
+buffer sp4_v_b_12 local_g0_4
+buffer sp4_v_b_15 local_g0_7
+buffer sp4_v_b_18 local_g0_2
+buffer sp4_v_b_5 local_g1_5
+routing sp4_h_r_0 sp4_v_t_37
+routing sp4_v_b_0 sp4_v_t_38
+
+.ramt_tile 3 8
+buffer glb_netwk_6 ram/RCLK
+buffer local_g0_2 ram/RCLKE
+buffer local_g0_3 ram/RADDR_3
+buffer local_g0_4 ram/RE
+buffer local_g0_6 ram/MASK_11
+buffer local_g0_6 ram/MASK_13
+buffer local_g0_6 ram/MASK_15
+buffer local_g0_6 ram/MASK_9
+buffer local_g0_6 ram/RADDR_10
+buffer local_g0_6 ram/RADDR_8
+buffer local_g0_6 ram/WDATA_11
+buffer local_g0_6 ram/WDATA_13
+buffer local_g0_6 ram/WDATA_15
+buffer local_g0_6 ram/WDATA_9
+buffer local_g0_7 ram/RADDR_5
+buffer local_g1_1 ram/RADDR_6
+buffer local_g1_2 ram/RADDR_7
+buffer local_g1_5 ram/RADDR_0
+buffer local_g1_6 ram/MASK_10
+buffer local_g1_6 ram/MASK_12
+buffer local_g1_6 ram/MASK_14
+buffer local_g1_6 ram/MASK_8
+buffer local_g1_6 ram/RADDR_9
+buffer local_g1_6 ram/WDATA_10
+buffer local_g1_6 ram/WDATA_12
+buffer local_g1_6 ram/WDATA_14
+buffer local_g1_6 ram/WDATA_8
+buffer local_g2_0 ram/RADDR_2
+buffer local_g2_4 ram/RADDR_4
+buffer local_g3_6 ram/RADDR_1
+buffer ram/RDATA_15 sp4_h_r_14
+buffer ram/RDATA_15 sp4_v_b_14
+buffer ram/RDATA_15 sp4_v_b_46
+buffer ram/RDATA_8 sp12_v_b_16
+buffer ram/RDATA_8 sp4_v_b_16
+buffer sp4_h_r_14 local_g0_6
+buffer sp4_h_r_14 local_g1_6
+buffer sp4_h_r_2 local_g0_2
+buffer sp4_r_v_b_12 local_g2_4
+buffer sp4_r_v_b_2 local_g1_2
+buffer sp4_r_v_b_22 local_g3_6
+buffer sp4_r_v_b_8 local_g2_0
+buffer sp4_v_b_1 local_g1_1
+buffer sp4_v_b_11 local_g0_3
+buffer sp4_v_b_15 local_g0_7
+buffer sp4_v_b_20 local_g0_4
+buffer sp4_v_b_5 local_g1_5
+routing sp4_v_b_8 sp4_h_r_2
+
+.ramt_tile 3 10
+buffer glb_netwk_6 ram/RCLK
+buffer local_g0_3 ram/RADDR_3
+buffer local_g0_6 ram/MASK_11
+buffer local_g0_6 ram/MASK_13
+buffer local_g0_6 ram/MASK_15
+buffer local_g0_6 ram/MASK_9
+buffer local_g0_6 ram/RADDR_10
+buffer local_g0_6 ram/RADDR_8
+buffer local_g0_6 ram/WDATA_11
+buffer local_g0_6 ram/WDATA_13
+buffer local_g0_6 ram/WDATA_15
+buffer local_g0_6 ram/WDATA_9
+buffer local_g0_7 ram/RADDR_5
+buffer local_g1_1 ram/RADDR_6
+buffer local_g1_3 ram/RCLKE
+buffer local_g1_5 ram/RADDR_0
+buffer local_g1_6 ram/MASK_10
+buffer local_g1_6 ram/MASK_12
+buffer local_g1_6 ram/MASK_14
+buffer local_g1_6 ram/MASK_8
+buffer local_g1_6 ram/RADDR_9
+buffer local_g1_6 ram/WDATA_10
+buffer local_g1_6 ram/WDATA_12
+buffer local_g1_6 ram/WDATA_14
+buffer local_g1_6 ram/WDATA_8
+buffer local_g2_0 ram/RADDR_2
+buffer local_g2_4 ram/RE
+buffer local_g3_2 ram/RADDR_7
+buffer local_g3_5 ram/RADDR_4
+buffer local_g3_6 ram/RADDR_1
+buffer ram/RDATA_15 sp4_h_r_14
+buffer ram/RDATA_15 sp4_v_b_14
+buffer ram/RDATA_15 sp4_v_b_46
+buffer ram/RDATA_8 sp4_r_v_b_33
+buffer sp12_v_b_12 local_g2_4
+buffer sp4_h_r_14 local_g0_6
+buffer sp4_h_r_14 local_g1_6
+buffer sp4_r_v_b_18 local_g3_2
+buffer sp4_r_v_b_22 local_g3_6
+buffer sp4_r_v_b_8 local_g2_0
+buffer sp4_v_b_11 local_g0_3
+buffer sp4_v_b_15 local_g0_7
+buffer sp4_v_b_17 local_g1_1
+buffer sp4_v_b_21 local_g1_5
+buffer sp4_v_b_29 local_g3_5
+buffer sp4_v_b_3 local_g1_3
+routing sp4_v_b_0 sp4_v_t_38
+
+.ramt_tile 3 12
+buffer glb_netwk_6 ram/RCLK
+buffer local_g0_2 ram/RCLKE
+buffer local_g0_4 ram/RE
+buffer local_g0_6 ram/MASK_11
+buffer local_g0_6 ram/MASK_13
+buffer local_g0_6 ram/MASK_15
+buffer local_g0_6 ram/MASK_9
+buffer local_g0_6 ram/RADDR_10
+buffer local_g0_6 ram/RADDR_4
+buffer local_g0_6 ram/RADDR_6
+buffer local_g0_6 ram/RADDR_8
+buffer local_g0_6 ram/WDATA_11
+buffer local_g0_6 ram/WDATA_13
+buffer local_g0_6 ram/WDATA_15
+buffer local_g0_6 ram/WDATA_9
+buffer local_g1_5 ram/RADDR_2
+buffer local_g1_6 ram/MASK_10
+buffer local_g1_6 ram/MASK_12
+buffer local_g1_6 ram/MASK_14
+buffer local_g1_6 ram/MASK_8
+buffer local_g1_6 ram/RADDR_3
+buffer local_g1_6 ram/RADDR_5
+buffer local_g1_6 ram/RADDR_7
+buffer local_g1_6 ram/RADDR_9
+buffer local_g1_6 ram/WDATA_10
+buffer local_g1_6 ram/WDATA_12
+buffer local_g1_6 ram/WDATA_14
+buffer local_g1_6 ram/WDATA_8
+buffer local_g2_1 ram/RADDR_1
+buffer local_g2_2 ram/RADDR_0
+buffer neigh_op_lft_2 local_g0_2
+buffer neigh_op_lft_4 local_g0_4
+buffer ram/RDATA_15 sp4_h_r_14
+buffer ram/RDATA_15 sp4_v_b_14
+buffer ram/RDATA_15 sp4_v_b_46
+buffer sp4_h_r_14 local_g0_6
+buffer sp4_h_r_14 local_g1_6
+buffer sp4_r_v_b_9 local_g2_1
+buffer sp4_v_b_21 local_g1_5
+buffer sp4_v_b_26 local_g2_2
+routing sp4_v_t_45 sp4_h_l_39
+
+.ramt_tile 3 14
+buffer glb_netwk_6 ram/RCLK
+buffer local_g0_3 ram/RADDR_3
+buffer local_g0_6 ram/MASK_11
+buffer local_g0_6 ram/MASK_13
+buffer local_g0_6 ram/MASK_15
+buffer local_g0_6 ram/MASK_9
+buffer local_g0_6 ram/RADDR_10
+buffer local_g0_6 ram/RADDR_8
+buffer local_g0_6 ram/WDATA_11
+buffer local_g0_6 ram/WDATA_13
+buffer local_g0_6 ram/WDATA_15
+buffer local_g0_6 ram/WDATA_9
+buffer local_g0_7 ram/RADDR_5
+buffer local_g1_1 ram/RADDR_6
+buffer local_g1_3 ram/RCLKE
+buffer local_g1_5 ram/RE
+buffer local_g1_6 ram/MASK_10
+buffer local_g1_6 ram/MASK_12
+buffer local_g1_6 ram/MASK_14
+buffer local_g1_6 ram/MASK_8
+buffer local_g1_6 ram/RADDR_9
+buffer local_g1_6 ram/WDATA_10
+buffer local_g1_6 ram/WDATA_12
+buffer local_g1_6 ram/WDATA_14
+buffer local_g1_6 ram/WDATA_8
+buffer local_g2_0 ram/RADDR_2
+buffer local_g2_4 ram/RADDR_4
+buffer local_g3_2 ram/RADDR_7
+buffer local_g3_6 ram/RADDR_1
+buffer local_g3_7 ram/RADDR_0
+buffer ram/RDATA_15 sp4_h_r_14
+buffer ram/RDATA_15 sp4_v_b_14
+buffer ram/RDATA_15 sp4_v_b_46
+buffer ram/RDATA_8 sp4_v_b_32
+buffer ram/RDATA_9 sp4_v_b_2
+buffer sp12_v_b_15 local_g3_7
+buffer sp4_h_r_14 local_g0_6
+buffer sp4_h_r_14 local_g1_6
+buffer sp4_r_v_b_12 local_g2_4
+buffer sp4_r_v_b_18 local_g3_2
+buffer sp4_r_v_b_22 local_g3_6
+buffer sp4_r_v_b_8 local_g2_0
+buffer sp4_v_b_11 local_g0_3
+buffer sp4_v_b_13 local_g1_5
+buffer sp4_v_b_15 local_g0_7
+buffer sp4_v_b_17 local_g1_1
+buffer sp4_v_b_3 local_g1_3
+

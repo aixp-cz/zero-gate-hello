@@ -1,0 +1,4 @@
+set_io clk     35
+set_io tx      6
+set_io one_pin 13
+set_io led     39

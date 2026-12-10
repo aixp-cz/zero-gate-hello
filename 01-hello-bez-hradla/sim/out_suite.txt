@@ -1,0 +1,61 @@
+IO registr TX v netlistu: n47
+=== base
+INFO nuly po startu [takty] M=0 E=0 P2=0 P1=0 D=0
+smeti pred 1. kopii: 0 B b''; glitchu: 1
+kopii: 2, zacatky [ms]: [499.278, 998.482], odstupy [ms]: [499.204]
+text: b'Hello, world!\r\n'
+PASS
+=== zeros50
+INFO nuly po startu [takty] M=50 E=50 P2=50 P1=50 D=50
+smeti pred 1. kopii: 0 B b''; glitchu: 1
+kopii: 2, zacatky [ms]: [499.282, 998.486], odstupy [ms]: [499.204]
+text: b'Hello, world!\r\n'
+PASS
+=== zeros400
+INFO nuly po startu [takty] M=400 E=400 P2=400 P1=400 D=400
+smeti pred 1. kopii: 0 B b''; glitchu: 1
+kopii: 2, zacatky [ms]: [499.311, 998.515], odstupy [ms]: [499.204]
+text: b'Hello, world!\r\n'
+PASS
+=== zrand7
+INFO nuly po startu [takty] M=161 E=359 P2=350 P1=366 D=270
+smeti pred 1. kopii: 0 B b''; glitchu: 1
+kopii: 2, zacatky [ms]: [499.309, 998.513], odstupy [ms]: [499.204]
+text: b'Hello, world!\r\n'
+PASS
+=== rand1
+INFO start z nahodnych stavu: M=3986 E=4359 P2=8438 P1=9c59 D=0e00
+INFO nuly po startu [takty] M=0 E=0 P2=0 P1=0 D=0
+smeti pred 1. kopii: 2 B b'H\xf8'; glitchu: 1
+kopii: 3, zacatky [ms]: [389.306, 888.51, 1387.714], odstupy [ms]: [499.204, 499.204]
+text: b'Hello, world!\r\n'
+PASS
+=== rand2
+INFO start z nahodnych stavu: M=ecd4 E=ea58 P2=fc71 P1=b8b1 D=1c00
+INFO nuly po startu [takty] M=0 E=0 P2=0 P1=0 D=0
+smeti pred 1. kopii: 0 B b''; glitchu: 0
+kopii: 3, zacatky [ms]: [277.392, 776.596, 1275.8], odstupy [ms]: [499.204, 499.204]
+text: b'Hello, world!\r\n'
+PASS
+=== rand3
+INFO start z nahodnych stavu: M=a022 E=9158 P2=72aa P1=d50a D=2a00
+INFO nuly po startu [takty] M=0 E=0 P2=0 P1=0 D=0
+smeti pred 1. kopii: 11 B b'\xeb\x8b\t\xba\xbd\xc9\xb1\x91\x85\r\n'; glitchu: 0
+kopii: 3, zacatky [ms]: [165.739, 664.943, 1164.147], odstupy [ms]: [499.204, 499.204]
+text: b'Hello, world!\r\n'
+PASS
+=== upset (hodnoceno po 600.123 ms)
+INFO start z nahodnych stavu: M=4092 E=c956 P2=226f P1=b7ce D=9800
+INFO nuly po startu [takty] M=0 E=0 P2=0 P1=0 D=0
+INFO 600123051000 upset: M=4092 E=c956 P2=226f P1=b7ce D=9800
+smeti pred 1. kopii: 1 B b'\xfc'; glitchu: 0
+kopii: 2, zacatky [ms]: [879.214, 1378.418], odstupy [ms]: [499.204]
+text: b'Hello, world!\r\n'
+PASS
+celkem: PASS
+
+real	2m10.501s
+user	0m0.594s
+sys	0m0.948s
+af3e24731de13d00519c61343922629d2905dd5b3d9df52607d6c2713bf3038d *build/hello.asc
+d0d32722702e20fd0159a7118125699d9b8f5803e541e457bdf2b0bbc8bcb712 *build/hello.bin

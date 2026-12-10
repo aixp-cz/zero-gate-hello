@@ -1,0 +1,15 @@
+`define RAM_C0 ram40_6_19
+`define RAM_C1 ram40_19_13
+`define RAM_C2 ram40_6_7
+`define RAM_C3 ram40_6_11
+`define RAM_D ram40_19_9
+`define RAM_E ram40_6_15
+`define RAM_F ram40_6_3
+`define RAM_M ram40_6_9
+`define RAM_P1 ram40_6_23
+`define RAM_P2 ram40_6_21
+`define RAM_S0 ram40_6_17
+`define RAM_S1 ram40_19_11
+`define RAM_S2 ram40_6_5
+`define RAM_S3 ram40_6_13
+`define RAM_X ram40_6_1

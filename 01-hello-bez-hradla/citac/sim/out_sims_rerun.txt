@@ -1,0 +1,48 @@
+perioda radku 0.0007 s (1442.31 radku/s), PARK=61
+Info: 	         ICESTORM_LC:       0/   5280     0%
+Info: 	        ICESTORM_RAM:      15/     30    50%
+Info: 	               SB_IO:       4/     39    10%
+Info: 	               SB_GB:       1/      8    12%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 137.01 MHz (PASS at 12.00 MHz)
+logicke dlazdice v .asc: 660, pouzite LC (nenulove LUT/FF bity): 0
+RAM bloky s nenulovym obsahem: 15 [(6, 1), (6, 3), (6, 5), (6, 7), (6, 9), (6, 11), (6, 13), (6, 15), (6, 17), (6, 19), (6, 21), (6, 23), (19, 9), (19, 11), (19, 13)]
+-rw-r--r-- 1 user 197609 104090 Dec 10 19:12 build_fast/citac.bin
+IO registr TX: n93
+perioda radku v simulaci: 0.6933333333333334 ms, simulace 21 ms
+=== base
+INFO nuly po startu [takty] D=0 P1=0 P2=0 E=0 M=0 X=0 F=0 C0..3=0,0,0,0 S0..3=0,0,0,0
+radek: 28, prvni 0002, posledni 0029, preskoceno zkomolenych: [], chybnych stopbitu: 0
+PASS
+=== s9990
+INFO predvolba 9990
+INFO nuly po startu [takty] D=0 P1=0 P2=0 E=0 M=0 X=0 F=0 C0..3=0,0,0,0 S0..3=0,0,0,0
+radek: 28, prvni 9992, posledni 0019, preskoceno zkomolenych: [], chybnych stopbitu: 0
+PASS
+=== s0095
+INFO predvolba 95
+INFO nuly po startu [takty] D=0 P1=0 P2=0 E=0 M=0 X=0 F=0 C0..3=0,0,0,0 S0..3=0,0,0,0
+radek: 28, prvni 0097, posledni 0124, preskoceno zkomolenych: [], chybnych stopbitu: 0
+PASS
+=== rand1
+INFO nahodny start, M=07ce C0=62f3 C1=67c3 C2=485f C3=6547
+INFO nuly po startu [takty] D=0 P1=0 P2=0 E=0 M=0 X=0 F=0 C0..3=0,0,0,0 S0..3=0,0,0,0
+radek: 28, prvni 7036, posledni 7063, preskoceno zkomolenych: [], chybnych stopbitu: 0
+PASS
+=== rand2
+INFO nahodny start, M=0340 C0=9921 C1=6c93 C2=2afa C3=822f
+INFO nuly po startu [takty] D=0 P1=0 P2=0 E=0 M=0 X=0 F=0 C0..3=0,0,0,0 S0..3=0,0,0,0
+radek: 27, prvni 0034, posledni 0060, preskoceno zkomolenych: [], chybnych stopbitu: 1
+PASS
+=== rand3
+INFO nahodny start, M=fcb2 C0=cf4e C1=7363 C2=0b95 C3=9f16
+INFO nuly po startu [takty] D=0 P1=0 P2=0 E=0 M=0 X=0 F=0 C0..3=0,0,0,0 S0..3=0,0,0,0
+radek: 28, prvni 6532, posledni 6559, preskoceno zkomolenych: [], chybnych stopbitu: 0
+PASS
+=== upset
+INFO nahodny start, M=d643 C0=7ebb C1=9fe3 C2=1671 C3=8256
+INFO nuly po startu [takty] D=0 P1=0 P2=0 E=0 M=0 X=0 F=0 C0..3=0,0,0,0 S0..3=0,0,0,0
+INFO 7300058000 upset
+radek: 16, prvni 6133, posledni 6148, preskoceno zkomolenych: [], chybnych stopbitu: 1
+PASS
+LED prechody (base): 31
+celkem: PASS

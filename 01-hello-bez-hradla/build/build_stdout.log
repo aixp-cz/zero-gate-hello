@@ -1,0 +1,30 @@
+== generator
+text       b'Hello, world!\r\n'
+bitu       150 (+PARK=151)
+DIV        104  -> 115384.6 Bd (chyba +0.16 %)
+N1 x N2    225 x 256 = 57600 bitovych dob = 499.2 ms
+zotaveni   D<= 1, P1<= 1, P2<= 0 kroku do cyklu; M<= 150 kroku do PARK
+== yosys
+== nextpnr-ice40
+Info: 	         ICESTORM_LC:       0/   5280     0%
+Info: 	        ICESTORM_RAM:       5/     30    16%
+Info: 	               SB_IO:       3/     39     7%
+Info: 	               SB_GB:       1/      8    12%
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 199.12 MHz (PASS at 12.00 MHz)
+Reading input file.
+Analyzing connectivity.
+Counting resources.
+
+DFFs:      0
+LUTs:      0
+CARRYs:    0
+BRAMs:     6
+IOBs:      3
+PLLs:      0
+GLBs:      1
+logicke dlazdice v .asc: 660, pouzite LC (nenulove LUT/FF bity): 0
+RAM bloky s nenulovym obsahem: 5 [(6, 1), (6, 3), (6, 5), (6, 7), (6, 9)]
+== icepack
+-rw-r--r-- 1 user 197609 104090 Dec 10 18:52 build/hello.bin
+== icetime
+Total path delay: 6.92 ns (144.52 MHz)

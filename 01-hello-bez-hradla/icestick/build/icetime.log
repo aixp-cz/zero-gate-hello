@@ -1,0 +1,39 @@
+// Reading input .pcf file..
+// Reading input .asc file..
+// Reading 1k chipdb file..
+// Creating timing netlist..
+
+icetime topological timing analysis report
+==========================================
+
+Report for critical path:
+-------------------------
+
+        ram_3_5 (SB_RAM40_4K) [clk] -> RDATA[8]: 2.246 ns
+     2.246 ns net_4893 (d[8])
+        odrv_3_6_4893_7010 (Odrv4) I -> O: 0.372 ns
+        t125 (Span4Mux_v4) I -> O: 0.372 ns
+        t124 (Span4Mux_v4) I -> O: 0.372 ns
+        t123 (LocalMux) I -> O: 0.330 ns
+        inmux_3_14_7763_7812 (CEMux) I -> O: 0.603 ns
+     4.294 ns net_7812 (d[8])
+        ram_3_13 (SB_RAM40_4K) RCLKE [setup]: 0.267 ns
+     4.561 ns net_5878 (m[9])
+
+Resolvable net names on path:
+     2.246 ns ..  4.294 ns d[8]
+               RDATA[0] -> m[0]
+              RDATA[15] -> m[15]
+               RDATA[1] -> m[1]
+               RDATA[2] -> m[2]
+               RDATA[3] -> m[3]
+               RDATA[4] -> m[4]
+               RDATA[5] -> m[5]
+               RDATA[6] -> m[6]
+               RDATA[7] -> m[7]
+               RDATA[8] -> m[8]
+               RDATA[9] -> m[9]
+
+Total number of logic levels: 1
+Total path delay: 4.56 ns (219.27 MHz)
+
